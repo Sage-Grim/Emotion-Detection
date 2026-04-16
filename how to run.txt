@@ -1,0 +1,30 @@
+requirements
+tensorflow==2.10
+keras==2.10
+numpy==1.23.5
+opencv-python
+
+Step 1: Install Python 3.10 
+(because tensorflow only runs in Python 3.10)
+
+Step 2: Open project folder
+cd Emotion-Detection-master
+
+Step 3: Create venv
+python -m venv venv
+
+Step 4: Activate
+.\venv\Scripts\activate
+
+You should see:
+(venv)
+
+Step 5: Install Dependencies
+pip install tensorflow==2.10 keras==2.10 numpy==1.23.5 opencv-python
+(⏳ Wait until installation completes.)
+
+Step 6: Run the Project
+python test.py
+
+To Stop
+Press: Ctrl + C
